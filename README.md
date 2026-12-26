@@ -1,4 +1,4 @@
-# Chronos Retroluce
+# Casio
 
 Watchface digitale (Watch Face Format) per Xiaomi Watch 2 Pro.
 
